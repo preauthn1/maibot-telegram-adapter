@@ -31,7 +31,7 @@
   <rect x="52" y="52" width="84" height="8" fill="#c7461f"/>
   <text class="title" x="52" y="91" font-size="25" font-weight="700">preauthn1/maibot-telegram-adapter Star 历史</text>
   <text class="muted" x="52" y="510" font-size="13">首个 Star：2026-11-24</text>
-  <text class="muted" x="1148" y="510" font-size="13" text-anchor="end">更新于 2026-11-30 21:35 UTC+8</text>
+  <text class="muted" x="1148" y="510" font-size="13" text-anchor="end">更新于 2026-12-07 21:19 UTC+8</text>
   <text class="title" x="1148" y="69" font-size="30" font-weight="700" text-anchor="end">1</text>
   <text class="muted" x="1148" y="91" font-size="13" text-anchor="end">Stars</text>
   <line class="grid" x1="92" y1="460.00" x2="1128" y2="460.00"/>
@@ -40,16 +40,16 @@
   <text class="axis-label" x="76" y="113.00" text-anchor="end">1</text>
   <line class="grid" x1="92.00" y1="108" x2="92.00" y2="460"/>
   <text class="axis-label" x="92.00" y="494" text-anchor="middle">2026-11</text>
-  <line class="grid" x1="264.67" y1="108" x2="264.67" y2="460"/>
-  <text class="axis-label" x="264.67" y="494" text-anchor="middle">2026-11</text>
-  <line class="grid" x1="437.33" y1="108" x2="437.33" y2="460"/>
-  <text class="axis-label" x="437.33" y="494" text-anchor="middle">2026-11</text>
-  <line class="grid" x1="782.67" y1="108" x2="782.67" y2="460"/>
-  <text class="axis-label" x="782.67" y="494" text-anchor="middle">2026-11</text>
-  <line class="grid" x1="955.33" y1="108" x2="955.33" y2="460"/>
-  <text class="axis-label" x="955.33" y="494" text-anchor="middle">2026-11</text>
+  <line class="grid" x1="331.08" y1="108" x2="331.08" y2="460"/>
+  <text class="axis-label" x="331.08" y="494" text-anchor="middle">2026-11</text>
+  <line class="grid" x1="490.46" y1="108" x2="490.46" y2="460"/>
+  <text class="axis-label" x="490.46" y="494" text-anchor="middle">2026-11</text>
+  <line class="grid" x1="729.54" y1="108" x2="729.54" y2="460"/>
+  <text class="axis-label" x="729.54" y="494" text-anchor="middle">2026-12</text>
+  <line class="grid" x1="888.92" y1="108" x2="888.92" y2="460"/>
+  <text class="axis-label" x="888.92" y="494" text-anchor="middle">2026-12</text>
   <line class="grid" x1="1128.00" y1="108" x2="1128.00" y2="460"/>
-  <text class="axis-label" x="1128.00" y="494" text-anchor="middle">2026-11</text>
+  <text class="axis-label" x="1128.00" y="494" text-anchor="middle">2026-12</text>
   <path d="M 92.00 460 L 92.00 108.00 L 92.00 460 Z" fill="url(#area)"/>
   <polyline points="92.00,108.00" fill="none" stroke="#c7461f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="92.00" cy="108.00" r="6" fill="#fffdf8" stroke="#c7461f" stroke-width="4"/>
